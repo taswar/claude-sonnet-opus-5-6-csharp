@@ -1,8 +1,16 @@
 # Claude Sonnet 5.6 and Opus 5.6 from C#
 
+[![Build](https://github.com/taswar/claude-sonnet-opus-5-6-csharp/actions/workflows/dotnet.yml/badge.svg)](https://github.com/taswar/claude-sonnet-opus-5-6-csharp/actions/workflows/dotnet.yml)
+![.NET 11](https://img.shields.io/badge/.NET-11-512BD4)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
+
 ![Claude Sonnet 5.6 and Opus 5.6 for C# developers](claude-sonnet-5-6-opus-5-6-csharp-feature-image.png)
 
 A small .NET console sample that calls Claude Sonnet 5.6 and Opus 5.6 with the official [Anthropic C# SDK](https://github.com/anthropics/anthropic-sdk-csharp). The key, endpoint and model names are settings, so the same code runs against Anthropic directly or against a cloud platform (Amazon Bedrock, Claude Platform on AWS, Microsoft Foundry).
+
+- ⭐ If this sample helps you, star the repo so other .NET developers can find it.
+- 🔁 Related: [GPT-6.3 Astra C# Sample](https://github.com/taswar/gpt-6-3-astra-csharp)
+- For my free ebook on prompt engineering, see [Prompt Engineering for .NET Developers](https://github.com/taswar/PromptEngineeringForDotNetDevelopers)
 
 ## What it shows
 
@@ -23,8 +31,8 @@ A small .NET console sample that calls Claude Sonnet 5.6 and Opus 5.6 with the o
 ## Setup
 
 ```powershell
-git clone <this-repo-url>
-cd Claude-Sonnet-Opus-5-6-CSharp-Sample
+git clone https://github.com/taswar/claude-sonnet-opus-5-6-csharp.git
+cd claude-sonnet-opus-5-6-csharp
 dotnet user-secrets set "CLAUDE_API_KEY" "<your-key>"
 dotnet run -- check
 ```
